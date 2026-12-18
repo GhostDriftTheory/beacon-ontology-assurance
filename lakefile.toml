@@ -1,0 +1,19 @@
+name = "beacon-ontology-assurance"
+version = "0.2.0"
+defaultTargets = ["OntologyAssurance", "OntologySemantics", "GoalMinimal", "OntologyLifecycle", "OntologyFixture"]
+
+[[require]]
+name = "beacon-finite-closure-foundations"
+git = "https://github.com/GhostDriftTheory/beacon-finite-closure-foundations.git"
+rev = "61a87eba4c0c059c944474bbfd4c0d06c44b4a0f"
+
+[[lean_lib]]
+name = "OntologyAssurance"
+[[lean_lib]]
+name = "OntologySemantics"
+[[lean_lib]]
+name = "GoalMinimal"
+[[lean_lib]]
+name = "OntologyLifecycle"
+[[lean_lib]]
+name = "OntologyFixture"

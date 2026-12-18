@@ -1,0 +1,403 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "build": "isolated source compilation, warnings as errors, no cached .olean",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "module_axioms": {
+    "GoalMinimal.lean": {
+      "OntologyAssurance.all_future_requests_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.answer_bucket_exact": [
+        "propext"
+      ],
+      "OntologyAssurance.answer_table_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.bool_bucket_equivalence_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.coversBool_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.exact_report_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.finite_maximal_above": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_equivalence_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_maximal_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_summary_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximalProfiles_cover": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximal_above": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximal_matching_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.mem_maximalProfiles_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.middle_is_invisible_to_two_goals": [
+        "propext"
+      ],
+      "OntologyAssurance.middle_is_not_candidate_equivalent": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.omit_maximal_changes_answer": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyAssurance.lean": {
+      "OntologyAssurance.beacon_goal_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.candidate_semantics_iff": [],
+      "OntologyAssurance.compiled_candidate_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.finite_ontology_report_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.four_verdict_transfer": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.idle_discriminator": [],
+      "OntologyAssurance.joint_cannot_decode_strict": [],
+      "OntologyAssurance.joint_discriminator": [],
+      "OntologyAssurance.observation_decoder_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.ontology_recheck_old_duty": [
+        "propext"
+      ],
+      "OntologyAssurance.projected_beacon_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.review_projection": []
+    },
+    "OntologyFixture.lean": {
+      "OntologyAssurance.Fixture.all_trajectories_covered": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.authorized_closing_trace": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.bad_input_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.canonical_in_models": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.finalization_after_authorized_closure": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_gate_ready": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_run_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_verdicts": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.grounded": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.impossible_grounding_for_false_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.model_is_canonical": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.physical_hold_fixture": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.physical_pass_fixture": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.restored_pass_still_open": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.same_verdict_changed_context": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.stale_gates_not_ready": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.underapproximation_false_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyLifecycle.lean": {
+      "OntologyAssurance.LifecycleBridge.compiled_physical_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.every_boundary_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.fail_physical_nonvacuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.four_physical_verdicts_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.inconsistent_no_physical_world": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.invalid_packet_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.model_accepts_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.no_close_no_disappearance": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.ontology_end_to_end": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.pass_physical_nonvacuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.physical_summary_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.run_end_to_end": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.stale_packet_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.summary_owl_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.typed_gate_sound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.valid_within": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.verified_exact": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.withdrawal_verdicts": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.withdrawal_witnesses": [
+        "propext"
+      ]
+    },
+    "OntologySemantics.lean": {
+      "OntologyAssurance.OWL.all_assignments": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.axiom_eval_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.expr_eval_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.interpretation_local_ok": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.mem_models_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.owl_evidence_projection_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.owl_model_projection_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.singleton_assignment": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.singleton_satisfies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "new_declared_axiom_reports": 74,
+  "new_module_count": 5,
+  "remote_ci": "NOT_RUN",
+  "source_sha256": {
+    "GoalMinimal.lean": "eed0e0cd497c5e91e6d5db78fcac1459a239883e45b598d6b3b0e27626ef1658",
+    "OntologyAssurance.lean": "062ebb3ccf9e00da101c603896fd1294a8bf99c310c92dda3a78aba81a5fc901",
+    "OntologyFixture.lean": "341c7947a45a15cdfc8e8f0940c608a1abe99838187e3635243cc0c7eb9494a8",
+    "OntologyLifecycle.lean": "26b967f8fb3463a6850e7181316af7ab023e8a3693f88ed0f1b57fbdee423bc1",
+    "OntologySemantics.lean": "9cd07d3af7ee9c3e04395e38fe9fd240e316612a20d5456d60b8654f0fe6c613"
+  },
+  "status": "PASS",
+  "upstream_declared_axiom_reports": 33,
+  "upstream_files_verified": 10,
+  "upstream_pins": [
+    {
+      "path": "BeaconFiniteClosure.lean",
+      "ref": "61a87eba4c0c059c944474bbfd4c0d06c44b4a0f",
+      "repo": "GhostDriftTheory/beacon-finite-closure-foundations",
+      "sha": "ba6789914468166d820315b0f409b32f08992c25"
+    },
+    {
+      "path": "ResponsibilityOS/EvidenceDecoding.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "3890407b3e60192c89f397238b76f61aa9f1e3b0"
+    },
+    {
+      "path": "ResponsibilityOS/ObligationLineage.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "27e2dbbe7a7caf0a118105ded4ce1a7f089a851d"
+    },
+    {
+      "path": "ResponsibilityOS/ObservationClosure.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "c84eb66ed30be1b1541c230dd7b74a7693716025"
+    },
+    {
+      "path": "ResponsibilityOS/CrossAssurance.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "3334e6a24b8fe8f2560fe60b91713c0cfc003cff"
+    },
+    {
+      "path": "ResponsibilityOS/BeaconEvidence.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "5e2ac398fe1ecf4866c8098ad57df93dafd3d49c"
+    },
+    {
+      "path": "ResponsibilityOS/RowMargin.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "14d967f12fec9cae649c6510b2300323e0de54df"
+    },
+    {
+      "path": "ResponsibilityOS/EvidenceToHandoff.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "9615d0706890edde14ce68dcb25f7a990f959315"
+    },
+    {
+      "path": "ResponsibilityOS/FourPulseRecovery.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "ee940b672e800b4e7a0da130554f1956d4f6b064"
+    },
+    {
+      "path": "ResponsibilityOS/ResponsibilityHandoff.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "55051eb87f16651e9b79c690ee48db27edb9fbde"
+    }
+  ]
+}

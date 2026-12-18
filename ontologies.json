@@ -1,0 +1,49 @@
+{
+  "schema": "finite-ground-class-ontology-v1",
+  "scope": "one named observation window; Boolean class membership; no anonymous individuals or OWL reasoner",
+  "ontologies": {
+    "A": {
+      "classes": ["SourceA", "SourceB", "Concurrent", "Idle", "Tag", "Decor1", "Decor2", "Decor3"],
+      "axioms": [
+        ["eq", "Concurrent", ["and", "SourceA", "SourceB"]],
+        ["eq", "Idle", ["not", ["or", "SourceA", "SourceB"]]]
+      ],
+      "mapping": {"left": "SourceA", "right": "SourceB", "joint": "Concurrent", "idle": "Idle", "tag": "Tag"}
+    },
+    "B": {
+      "classes": ["Alpha", "Beta", "Overlap", "Quiet", "Badge", "AlphaAlias", "Department", "Color", "Batch", "Region"],
+      "axioms": [
+        ["eq", "AlphaAlias", "Alpha"],
+        ["eq", "Overlap", ["and", "AlphaAlias", "Beta"]],
+        ["eq", "Quiet", ["not", ["or", "AlphaAlias", "Beta"]]]
+      ],
+      "mapping": {"left": "AlphaAlias", "right": "Beta", "joint": "Overlap", "idle": "Quiet", "tag": "Badge"}
+    },
+    "B_drift": {
+      "classes": ["Alpha", "Beta", "Overlap", "Quiet", "Badge", "AlphaAlias", "Department", "Color", "Batch", "Region"],
+      "axioms": [
+        ["eq", "AlphaAlias", "Alpha"],
+        ["eq", "Overlap", ["or", "AlphaAlias", "Beta"]],
+        ["eq", "Quiet", ["not", ["or", "AlphaAlias", "Beta"]]]
+      ],
+      "mapping": {"left": "AlphaAlias", "right": "Beta", "joint": "Overlap", "idle": "Quiet", "tag": "Badge"}
+    }
+  },
+  "catalog": [
+    {"id": "joint_primary", "assertion": ["not", "joint"]},
+    {"id": "joint_backup", "assertion": ["not", "joint"]},
+    {"id": "left_clear", "assertion": ["not", "left"]},
+    {"id": "right_clear", "assertion": ["not", "right"]},
+    {"id": "joint_violation", "assertion": "joint"},
+    {"id": "idle_certificate", "assertion": "idle"},
+    {"id": "tag_true", "assertion": "tag"},
+    {"id": "tag_false", "assertion": ["not", "tag"]}
+  ],
+  "policy": {"wide": 1, "strict": 0},
+  "numerical_contract": {
+    "upstream_commit": "61a87eba4c0c059c944474bbfd4c0d06c44b4a0f",
+    "model": "two-coordinate Beacon impulse, one observation window, c = int(left)+int(right)",
+    "unit": "d (positive impulse unit)",
+    "wide_threshold": "3d/2", "strict_threshold": "d/2"
+  }
+}

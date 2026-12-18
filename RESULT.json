@@ -1,0 +1,187 @@
+{
+  "all_evidence_subsets": 256,
+  "checks": {
+    "antichain_context_checks": 1024,
+    "antichain_equivalence_relation_pairs": 65536,
+    "arbitrary_profile_relations": 256,
+    "direct_one_step_numeric_verdict_checks": 4608,
+    "equivalent_schema_context_rule_checks": 512,
+    "full_vs_projected_candidate_set_checks": 768,
+    "full_vs_projected_verdict_checks": 1536,
+    "goal_essential_maximal_masks": 216,
+    "goal_maximal_context_rule_checks": 256,
+    "goal_maximal_relation_pairs": 4096,
+    "goal_summary_ontology_context_rule_checks": 1536,
+    "semantic_drift_different_verdicts": 42,
+    "semantic_drift_total_context_rule_checks": 512,
+    "sensor_subset_partition_checks": 32
+  },
+  "counterexamples": {
+    "contradictory_irrelevant_tag": "INCONSISTENT",
+    "correlated_joint_actual_c": [
+      0,
+      1
+    ],
+    "drift_joint_only_wide_strict": [
+      "PASS",
+      "PASS"
+    ],
+    "idle_proof": "PASS",
+    "independent_marginals_c": [
+      0,
+      1,
+      2
+    ],
+    "independent_supports": [
+      "PASS",
+      "PASS",
+      "HOLD"
+    ],
+    "joint_only_wide_strict": [
+      "PASS",
+      "HOLD"
+    ],
+    "joint_violation": "FAIL",
+    "unknown_not_false": [
+      "HOLD",
+      "HOLD"
+    ]
+  },
+  "lean_verification": "SEE_LEAN_VERIFICATION.json (separate Lean audit)",
+  "lifecycle": {
+    "authorized_explicit_closure_required": true,
+    "duty_survives_restoration_and_schema_change": true,
+    "independent_gates_required": true,
+    "sequence": [
+      "PASS",
+      "HOLD",
+      "PASS"
+    ],
+    "stale_tampered_and_changed_scope_rejected": true
+  },
+  "limitations": [
+    "synthetic Boolean one-window ontology fragment",
+    "restricted OWL 2 class fragment only; no general OWL reasoner or sensor authenticity proof",
+    "no runtime or cost advantage measured"
+  ],
+  "minimal_actual_supports": {
+    "strict": [
+      [
+        "idle_certificate"
+      ],
+      [
+        "left_clear",
+        "right_clear"
+      ]
+    ],
+    "wide": [
+      [
+        "idle_certificate"
+      ],
+      [
+        "joint_backup"
+      ],
+      [
+        "joint_primary"
+      ],
+      [
+        "left_clear"
+      ],
+      [
+        "right_clear"
+      ]
+    ]
+  },
+  "minimal_worst_case_sensor_sets": {
+    "strict": [
+      [
+        "idle"
+      ],
+      [
+        "left",
+        "right"
+      ]
+    ],
+    "wide": [
+      [
+        "joint"
+      ],
+      [
+        "left",
+        "right"
+      ]
+    ]
+  },
+  "ontologies": {
+    "A": {
+      "joint_profiles": 8,
+      "maximal_joint_profiles": 8,
+      "primitive_assignments": 256,
+      "satisfying_full_models": 64,
+      "verdict_counts": {
+        "strict": {
+          "FAIL": 3,
+          "HOLD": 36,
+          "INCONSISTENT": 157,
+          "PASS": 60
+        },
+        "wide": {
+          "FAIL": 3,
+          "HOLD": 3,
+          "INCONSISTENT": 157,
+          "PASS": 93
+        }
+      }
+    },
+    "B": {
+      "joint_profiles": 8,
+      "maximal_joint_profiles": 8,
+      "primitive_assignments": 1024,
+      "satisfying_full_models": 128,
+      "verdict_counts": {
+        "strict": {
+          "FAIL": 3,
+          "HOLD": 36,
+          "INCONSISTENT": 157,
+          "PASS": 60
+        },
+        "wide": {
+          "FAIL": 3,
+          "HOLD": 3,
+          "INCONSISTENT": 157,
+          "PASS": 93
+        }
+      }
+    },
+    "B_drift": {
+      "joint_profiles": 8,
+      "maximal_joint_profiles": 8,
+      "primitive_assignments": 1024,
+      "satisfying_full_models": 128,
+      "verdict_counts": {
+        "strict": {
+          "FAIL": 9,
+          "HOLD": 9,
+          "INCONSISTENT": 151,
+          "PASS": 87
+        },
+        "wide": {
+          "FAIL": 0,
+          "HOLD": 6,
+          "INCONSISTENT": 151,
+          "PASS": 99
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "strict": 0,
+    "wide": 1
+  },
+  "upstream_residual_arithmetic": {
+    "C": 6304775962688,
+    "D": 38307648433896,
+    "six_C_less_than_D": true,
+    "three_C_plus_two_D_le_three_D": true
+  }
+}

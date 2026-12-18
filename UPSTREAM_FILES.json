@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "GhostDriftTheory/beacon-finite-closure-foundations",
+    "ref": "61a87eba4c0c059c944474bbfd4c0d06c44b4a0f",
+    "path": "BeaconFiniteClosure.lean",
+    "sha": "ba6789914468166d820315b0f409b32f08992c25"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/EvidenceDecoding.lean",
+    "sha": "3890407b3e60192c89f397238b76f61aa9f1e3b0"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/ObligationLineage.lean",
+    "sha": "27e2dbbe7a7caf0a118105ded4ce1a7f089a851d"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/ObservationClosure.lean",
+    "sha": "c84eb66ed30be1b1541c230dd7b74a7693716025"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/CrossAssurance.lean",
+    "sha": "3334e6a24b8fe8f2560fe60b91713c0cfc003cff"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/BeaconEvidence.lean",
+    "sha": "5e2ac398fe1ecf4866c8098ad57df93dafd3d49c"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/RowMargin.lean",
+    "sha": "14d967f12fec9cae649c6510b2300323e0de54df"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/EvidenceToHandoff.lean",
+    "sha": "9615d0706890edde14ce68dcb25f7a990f959315"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/FourPulseRecovery.lean",
+    "sha": "ee940b672e800b4e7a0da130554f1956d4f6b064"
+  },
+  {
+    "repo": "GhostDriftTheory/responsibility-os-foundations",
+    "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+    "path": "ResponsibilityOS/ResponsibilityHandoff.lean",
+    "sha": "55051eb87f16651e9b79c690ee48db27edb9fbde"
+  }
+]

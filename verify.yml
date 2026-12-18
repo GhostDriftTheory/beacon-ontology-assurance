@@ -1,0 +1,60 @@
+name: Verify ontology bridge
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python verify.py > reproduced.json && diff -u RESULT.json reproduced.json
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          build-args: '--wfail'
+          use-github-cache: false
+          use-mathlib-cache: false
+      - name: Audit exact pinned upstream sources and all declarations
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYTHON'
+          import json
+          import shutil
+          import subprocess
+          from pathlib import Path
+
+          sources = Path("/tmp/ontology-upstream")
+          roots = {}
+          for root in Path(".lake/packages").iterdir():
+              if root.is_dir() and (root / ".git").exists():
+                  rev = subprocess.check_output(
+                      ["git", "-C", str(root), "rev-parse", "HEAD"], text=True
+                  ).strip()
+                  roots.setdefault(rev, []).append(root)
+          for entry in json.loads(Path("UPSTREAM_FILES.json").read_text()):
+              matches = [root / entry["path"] for root in roots.get(entry["ref"], [])
+                         if (root / entry["path"]).is_file()]
+              if len(matches) != 1:
+                  raise SystemExit(f"Expected one source for {entry['repo']} {entry['ref']} {entry['path']}")
+              dest = sources / entry["path"]
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(matches[0], dest)
+          PYTHON
+          python3 verify_lean_local.py --upstream-root /tmp/ontology-upstream --output /tmp/ontology-audit
