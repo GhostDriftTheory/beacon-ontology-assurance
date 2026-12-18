@@ -1,5 +1,7 @@
 # Beacon × Finite Closure — Ontology Assurance
 
+[![Verify ontology bridge](https://github.com/GhostDriftTheory/beacon-ontology-assurance/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/GhostDriftTheory/beacon-ontology-assurance/actions/workflows/verify.yml)
+
 **From enterprise ontology to mathematically verifiable assurance and responsibility.**
 
 Research by **AI Assurance, Inc.** · v0.2.0 · December 18, 2026
@@ -185,7 +187,7 @@ The upstream responsibility logic is used directly. Every old duty, and each new
 
 All five repository modules and ten exact upstream source modules were compiled from scratch with Lean 4.19.0, warnings treated as errors, and no cached compiled artifacts. The declared audits allow only standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`); no `sorryAx` or unexpected axiom was reported. The [machine-readable verification record](LEAN_VERIFICATION.json) records the source SHA-256 fingerprints, exact upstream Git blob hashes, and per-declaration dependencies for this repository.
 
-This is a locally reproduced build, not a claim that a remote GitHub Actions run has already passed.
+**Independently reproduced on GitHub Actions.** On December 18, 2026, [workflow run #4](https://github.com/GhostDriftTheory/beacon-ontology-assurance/actions/runs/50201213202) passed the Python byte-for-byte regression check, the Lean 4.19.0 Lake build, and the isolated source and axiom audit (74 repository and 33 upstream reports). The bundled `LEAN_VERIFICATION.json` remains the original local verification snapshot (`remote_ci: NOT_RUN`); the linked successful run provides the remote verification evidence.
 
 ### Independent executable diagnostics
 
@@ -214,10 +216,9 @@ python3 verify.py > reproduced.json
 diff -u RESULT.json reproduced.json
 ```
 
-**Lean 4.19.0**, Git access to the pinned foundations:
+**Lean 4.19.0**, Git access to the pinned foundations, and the committed `lake-manifest.json`:
 
 ```bash
-lake update
 lake build --wfail
 ```
 
@@ -231,10 +232,10 @@ git -C /tmp/ontology-responsibility checkout --detach 911660d57f20ae9a3860512037
 mkdir -p /tmp/ontology-upstream
 cp /tmp/ontology-beacon/BeaconFiniteClosure.lean /tmp/ontology-upstream/
 cp -r /tmp/ontology-responsibility/ResponsibilityOS /tmp/ontology-upstream/
-python3 verify_lean_local.py --upstream-root /tmp/ontology-upstream --output /tmp/ontology-audit
+python3 verify_lean_local.py --upstream-root /tmp/ontology-upstream --output /tmp/ontology-audit --lean "$(elan which lean)"
 ```
 
-The last command checks every required blob against [UPSTREAM_FILES.json](UPSTREAM_FILES.json), compiles the 15 modules in an isolated temporary directory, and regenerates the audit transcript and machine-readable result. No compiled upstream artifacts are required. The bundled [GitHub Actions workflow](.github/workflows/verify.yml) runs Python diagnostics, the Lake build, and the exact isolated audit against Git-blob-checked sources from the pinned Lake dependencies. Remote execution should be verified after upload.
+The audit command resolves the pinned Lean executable through Elan before entering the isolated directory; for a standalone Lean installation, supply its absolute executable path via `--lean`. The last command checks every required blob against [UPSTREAM_FILES.json](UPSTREAM_FILES.json), compiles the 15 modules in an isolated temporary directory, and regenerates the audit transcript and machine-readable result. No compiled upstream artifacts are required. The bundled [GitHub Actions workflow](.github/workflows/verify.yml) runs Python diagnostics, the Lake build, and the exact isolated audit against Git-blob-checked sources from the pinned Lake dependencies. The latest CI status is shown by the badge above.
 
 ## Foundation repositories
 
