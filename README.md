@@ -321,4 +321,8 @@ The limits of the proof are explicit:
 
 Copyright © 2026 AI Assurance, Inc. All rights reserved.
 
-No copyright or patent license is granted beyond rights required by applicable law or GitHub's Terms of Service. The upstream repositories retain their respective rights statements and terms. See [NOTICE](NOTICE).
+**Patent notice (patent applications pending):** Certain technologies relevant to this research are the subject of pending international patent applications **PCT/JP2026/036342** and **PCT/JP2026/037534**. This notice does not assert that a patent has been granted or that every part of this repository falls within a patent claim.
+
+No copyright or patent license, express or implied, is granted by this publication beyond rights provided by applicable law or GitHub's Terms of Service. Uses requiring permission beyond those rights, including commercial implementation or incorporation into products or services where a license is required, require separate prior written authorization from the applicable rights holder.
+
+The upstream repositories retain their respective rights statements and terms. See [NOTICE](NOTICE).
