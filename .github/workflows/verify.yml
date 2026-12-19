@@ -16,6 +16,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python verify.py > reproduced.json && diff -u RESULT.json reproduced.json
+      - name: Independent input checker and fixed fixture reproduction
+        run: |
+          python -u input_bridge/tests/test_bridge.py
+          python input_bridge/make_lean_fixtures.py --check
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -57,4 +61,11 @@ jobs:
               dest.parent.mkdir(parents=True, exist_ok=True)
               shutil.copyfile(matches[0], dest)
           PYTHON
-          python3 verify_lean_local.py --upstream-root /tmp/ontology-upstream --output /tmp/ontology-audit --lean "$(elan which lean)"
+          python3 verify_lean_local.py --upstream-root /tmp/ontology-upstream --output /tmp/ontology-audit --lean "$(elan which lean)" --input-bridge
+      - name: Retain the isolated audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: ontology-lean-audit
+          path: /tmp/ontology-audit/
+          if-no-files-found: error
+          retention-days: 14
