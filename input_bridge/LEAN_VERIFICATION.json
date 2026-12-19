@@ -1,0 +1,862 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "build": "isolated source compilation, warnings as errors, no cached .olean",
+  "compiled_source_modules": 20,
+  "input_bridge": {
+    "general_theorems": 8,
+    "kernel_regressions": 25,
+    "runtime_diagnostics": {
+      "accepted": 260,
+      "assignment_truth_vectors": 4331,
+      "fixture_sha256": {
+        "Doc000.ofn": "51f5c64377e4745d0a0d3a1231df3480b18f1482be1ff248bb77f7a5ca875316",
+        "Doc001.ofn": "c2f902df00482ca54e554eba97aac3f31467344501d2ac6cdde0c1cd83d183a9",
+        "Doc002.ofn": "cb4c9a9be940e5615a45a2d6fcf2b9cff55df869b6123bd5d79548359742c4ff",
+        "Doc003.ofn": "bd4c61dd882dd7b55cb35939a676b8ed784369349828df87e44d50e88fa15c6b",
+        "Doc004.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc005.ofn": "f94fec274b93f9dd89de9b44dff6367a3ecf9756bd591d1bbd208d92f8738857",
+        "Doc006.ofn": "419d2476fbce3cf56be2907f77c5c8ac2f39de514c066d9f2bbedc2118af2051",
+        "Doc007.ofn": "d5e88622738adc9d143d461f7d872afe170be3e257654d65854042afc91680b9",
+        "Doc008.ofn": "324e29b2d2ceecde1029fc5acc60cc1724b30ee31eb8460ceec49a4a4d436e79",
+        "Doc009.ofn": "10a5b0cd822015ddcb413dddde0a1407bfbb30b9d627911e4eae5e9406ad4333",
+        "Doc010.ofn": "9de750db716c16d5d2642c4e80d0af2689bbaa877820df4a5c3750c31fbcdbe1",
+        "Doc011.ofn": "393755982b7ed5e715648f6550ee18f1d4012492b5b4ebab3377fa8425312275",
+        "Doc012.ofn": "828106b3bba5d9eeaf9cef36bc2521ea9eaa21088d31d1301cf3117d602de944",
+        "Doc013.ofn": "5b131970970504ae2e2c24866360f0714c52787d6285dfdc66d8e82c875d3a60",
+        "Doc014.ofn": "a7397f4f55cc92bf26aeef1eb253dea462d0ba70d1ce1d2a3f2065f31c37e6f4",
+        "Doc015.ofn": "e894ab7b994242d9e71128a1108c1c4aec32ac45a70789af461343e2bc84f834",
+        "Doc016.ofn": "ada7842693ca6802e6c921ba3e1a5666839f9d7c815d3e042e0a9e7d2f8ed3e6",
+        "Doc017.ofn": "9798e87a9bdbbe3eccaec9e6c293b64fe7ec1a279f58d3e93fea00afa972f767",
+        "Doc018.ofn": "e163fe73152d6cc3f7ba442d8083c714b6f2e12965c2ae9754dc522aeb7447bc",
+        "Doc019.ofn": "ffaf6f489b12c71ac569ea91a5001bd11fe195e73e96128b8b5aace5ad5aa4b4",
+        "Doc020.ofn": "f2c9cd51da622a3e7b438516e256fd9ec54b44f99883e69b3322e8ec3ee23953",
+        "Doc021.ofn": "ffda5645661b9d708f4dc5508eb19a20e8be5fe61f13462b30f46eafae46f0d6",
+        "Doc022.ofn": "28277a014448b4541bc09c3685a89e36fe0f77e1e3ebbee0b803058e78a24941",
+        "Doc023.ofn": "38fa439dfca1e0885417b5d2e9ecac42a514c3334e4be0ea66edd94314c76d47",
+        "Doc024.ofn": "ba5c59b35fc19b801f3b4496690c635eed3dabc24717b2490b45558f3625f425",
+        "Doc025.ofn": "7e611f8a65214f91b778e2faee9366c9d488ecba8be9964e32a15084fca36eba",
+        "Doc026.ofn": "22b33cff00d9a3cb95fae1068b5b3952aa3013bf2a0424155a2f05b99940423f",
+        "Doc027.ofn": "f9d95b70794b653aa9bd9ceb5f2e65f68b5f329ce09fe2eb6f228e68103ec575",
+        "Doc028.ofn": "5c493cf1ea4846f2cc832db3c2f6c15c67414a5f9ba25404f84c359bc5bf9aad",
+        "Doc029.ofn": "710cd576e4961be3577d0a9bc1581fee342249c40511dbfbebc8e036b829f123",
+        "Doc030.ofn": "3dce58aee027006bafa2e496145ccca5a4fe644b80c2720d37b490333b673af0",
+        "Doc031.ofn": "b323b2ada90c0535a85b73d711aca73f2b7506ba9dfca4e1637d8620865c599e",
+        "Doc032.ofn": "c8863cfd47b113692ef7c1f1c0632980d1888e000ac83a92cdac35b96e7443f8",
+        "Doc033.ofn": "8463cb218e92e10676d0f297455b2d4f059930c47ac63d82c98f0f7111163b7e",
+        "Doc034.ofn": "4f527860294ba83026caae5e9d57c8d692ad421a85e5807820a78fcfe5d6640b",
+        "Doc035.ofn": "f4f33b7eddea42d7473dd511a7ef66f94c0c4162c619f8fc5f55fe9cf042e8cf",
+        "Doc036.ofn": "1b8f40ff7793e72205a4a5f024f507aeee1ef6d352a144390b27d19fccb96f5f",
+        "Doc037.ofn": "f90408d37c17935e1246ffda4698e898df680ca10bbf4c693454dbfa3c2baf71",
+        "Doc038.ofn": "c34bfc2af20a32966a5e2cd8196affe1ec9a2e2efb3dc5e21a5e21891ed5e8ea",
+        "Doc039.ofn": "ce7ec04b6c84d75a9151e49323224287bc850ddaf7124445a594fa0de596e8ef",
+        "Doc040.ofn": "1488fe1d2cb9e14ca50f20a8bc6984f13ef3302974acd989709c847006982daf",
+        "Doc041.ofn": "51cd81cac731b1286ed0fbd09458b8eb37a0f3729f7ea12cc471b5fd9defcabd",
+        "Doc042.ofn": "169cf19f287b582ca420dd680c69e21e467c02bf743bf8c64cb603734b4e269e",
+        "Doc043.ofn": "1dd2a24f0159f5fa44b47c40596ed9e7324c22f74e94c5c18c46d0aab11aab1e",
+        "Doc044.ofn": "d856f37c5b553fe4f04a492c87bdfda09958a28465d91df1b02f44361f63c554",
+        "Doc045.ofn": "8899949c571bb1bd973bd54ab0fec1ed82f2a7c7cb2cb2fc2b9e814eb7e9a01a",
+        "Doc046.ofn": "c10f5f45eadcc4e13561e94c5f4794a25071d00577f64d9f16e2e98e7cee2c9c",
+        "Doc047.ofn": "815298d66ede1ca7dbcb8a030db88dd2931d0d66ce2b40be67144167080b91d0",
+        "Doc048.ofn": "4ea76f2955725207bad4faf27698a5b9e9165ef7365c91d1da5a9af25a9691d1",
+        "Doc049.ofn": "3695f4df5b0265c7769db5f94d3824ad8657dd7c596cc69c01640ec44eefebba",
+        "Doc050.ofn": "75349938d13b7ee14417653e48e88f221ea8746e58f7288617e81f331e1cf81b",
+        "Doc051.ofn": "81db10185c176c419fa3d36044a2b1ac2691b732e07034da4dd3760261c2449c",
+        "Doc052.ofn": "92bc48767558200b6934224f54bec9027afd083adfe5313714c2779e445322a5",
+        "Doc053.ofn": "57937d65b1c217f63d820050b5280efae4f5234626d760f201af26ba3541748c",
+        "Doc054.ofn": "fd0e7fdb870adf9a39799d932a29a6d44416a3df2376504693249799850da041",
+        "Doc055.ofn": "19a229e741a595a13e37be894e2e76faedebf3709fb06b3238720a1497d2d527",
+        "Doc056.ofn": "344c0ed67aa072ff52fb3109947a4e18323790b512491f5d466dcf509c02abbb",
+        "Doc057.ofn": "1ebeb485751ca0548450b21dcd06b90a6c8018606c68f8356edda7209e898605",
+        "Doc058.ofn": "12c80415b8643f33dc4f7e73414d6b4bd570ef2c1effd8cf598b5c1c34edb55e",
+        "Doc059.ofn": "5434696d66cb3710f483a1393fa544b1845d22baaf4bb55d73966d07578827a0",
+        "Doc060.ofn": "3538d128bc61c25ba8e5e2e19c01b7fa2bbb0cf9309b4fe96ad44c17ed622e94",
+        "Doc061.ofn": "6837728111c2bfb12f8fb81df1152b284b45179fb971cf19168710a90895e767",
+        "Doc062.ofn": "25a56a41469d2aca1a030d40e0abae606c03e6bc3c0b879ed3ee71921522834c",
+        "Doc063.ofn": "4f39258cd0250b71f06625786a3442bdee42bc43980ff3cb6aa993933ee964be",
+        "Doc064.ofn": "100df05fe5279468e532fedb08c265cbc8381316dedd9294786328aa1db4f3ae",
+        "Doc065.ofn": "f176be0d6d1e971e8023bdced50abcedc510b362c16ab39e751e82ba6b8ce1f7",
+        "Doc066.ofn": "42cb325d31e8631c80c9b86176e6b14b31987e4eb2ed7ef8a5588067f684b035",
+        "Doc067.ofn": "037108db0def97888c52a150812b28ca973d39aff1553d8e6fa3974e0b339d36",
+        "Doc068.ofn": "907707cd76973788d8c37f59999011cf53c199b2a7cf9391934c7c8314e06e3e",
+        "Doc069.ofn": "03d9f4c1cdecb063af791af5d0df55f88fd471ceed8a7b0be177a3b54a0b4318",
+        "Doc070.ofn": "1cf873c4e68676c40c521a49cefccefad8740b99e8007895a244c75d001a95a3",
+        "Doc071.ofn": "2a50b88309ebf81999667e73a1ca8b0426ee1f0610adf093a7a3ca63d33e3e9a",
+        "Doc072.ofn": "4dfc746f2aaa3d27f3a8eba5ea84a8c80a28e3a423307f4875d61ee7ed604cbe",
+        "Doc073.ofn": "31bd270bc90053eccd0f879a3a753c83281a811c509a4e9b5d0367d94bb8de59",
+        "Doc074.ofn": "59b3fd771ff9f7cc3204db9b6b3e2ed7d8d465338498925f60a52fd67561071c",
+        "Doc075.ofn": "0e8002347e161c15d4444cd33d859503ee127e76a02951fb51b4a7c699a9da74",
+        "Doc076.ofn": "9d1f084d4e3303e858c4a7b54dfd98654a44f30332ff4d93b806abcbe27c2d95",
+        "Doc077.ofn": "735df06ff5e15cb0d85d397bab4f197c31bb78eab4e095a07f838650c0dbc98a",
+        "Doc078.ofn": "5b87c7e895cbcaab1c0ce24efd074454806001a910d259a31ec7115c014f20b1",
+        "Doc079.ofn": "1ee90f8324723d6f7f94c4ba78814fd585030d66b34a5b9b1dc0be9e852d81e0",
+        "Doc080.ofn": "fd52f5f363024065e0e607fd89a9f685409fb96c4ee0b7d898e86b5d76bd0ca1",
+        "Doc081.ofn": "07221260ce060d3e2f019feb09ddbfec253970def80c5118997e35eb044f45a2",
+        "Doc082.ofn": "35ba69dae4f22e4691fcc68eab22dff8a3e9f0fd5042adb46bbc6b2c6a5a0e66",
+        "Doc083.ofn": "599491677574b8378326fa836cebafa0caed0dea009b61ff24fa99627dfbb0ae",
+        "Doc084.ofn": "5f88d1475ebafff76c0d25fd8b3d4e1012863e1695f1813a69614b9b47b3c3ad",
+        "Doc085.ofn": "f67b5670b52564a3b959527d4d857a7ac8fc28ba309f16e9dc86c68471b6d8d7",
+        "Doc086.ofn": "1a91a4fb79213d0e9009f2a296af621b700f1105017ec2d7d5bcaa386b892c26",
+        "Doc087.ofn": "6b671d0f2cb8a5e042a3598f96dfdd7c7f319797689e17535d9807215cc6548f",
+        "Doc088.ofn": "f63384f48c6ed450f3f9ef88b2288b4bbcb7951520cee2496d3996b0e7c00ceb",
+        "Doc089.ofn": "a1ab5498642300a789cd57e5c7b6a01af59e0707a7e3c316a250d9f6f9ad9c44",
+        "Doc090.ofn": "7c985a0d2b8ebc2377e00e06a33b4883fefeab1003c20e6042a00b4fe7b226fb",
+        "Doc091.ofn": "14bf089b4783d0355798d17fb0a5b9d09fd874ebd605fc0dae9280fcb7285c8c",
+        "Doc092.ofn": "dc39a1350a12133fc9ce5953f35f82c4ed04bab0a82c91181a63894b56af02bf",
+        "Doc093.ofn": "1decf5a65dfc0f29718f30070cc8fda8261ac4e4ae126a76e3b8d88e95bda89b",
+        "Doc094.ofn": "6e5c2f55c7e18c5508b862535dd2cfc3139af125ce98798a28a00a172c689b61",
+        "Doc095.ofn": "731684ee16cd73895df70e19382d7ed99aaf3fae30bfbb75dc246066f9d245c6",
+        "Doc096.ofn": "c783b63779360a0f377ac4479de69546a9cfb2c7738b5d60033a3efd69dcbf0d",
+        "Doc097.ofn": "d044c64ee4661fb6507345eaaf62e0ec82f0d0aa06e0f85dd39fe414fd66b02d",
+        "Doc098.ofn": "7cb59bed5ab742d7ac3701276ebf62657a8382d114277c4f7dd557fe2a4ec425",
+        "Doc099.ofn": "10349991da26078fc09dedfe505038ae94be585579a0d939dda7698c8014809c",
+        "Doc100.ofn": "060afff096540655709a66061f8ebd664f038a6407d7e1c372cb70ac004da582",
+        "Doc101.ofn": "4044e37350bf2d793f7dea3acc9b40b368da0fb8da5e94051fd7af4c808d1012",
+        "Doc102.ofn": "6a7679e43ee08507f07724846bf7dbe2d9b43b87d0b6349f564b31fefb6d8fe4",
+        "Doc103.ofn": "5561cb1481fdfbb4edc4206e597b338aa341a16707d65412486e91617e6787d3",
+        "Doc104.ofn": "802830b10bf133f3cd0e60d3c3ad7d08763e928c8974acb342d1b69d0ec489df",
+        "Doc105.ofn": "d600bf1f51f757380fa7d88c5716e22efd2a451dcb9206d618ad0d24b6eb3bfa",
+        "Doc106.ofn": "796b1662ee83f8df9d8d0b8689c58f08a827bf5b326db9d52869d5ace3d3575d",
+        "Doc107.ofn": "e701d4a9dccde8d02948324d722df77d9e3debff4a959503dc35ea733c9848ba",
+        "Doc108.ofn": "845f404232b4b5daf5245e697fe58843f9f4402876a70b4f771db8d53d5121f2",
+        "Doc109.ofn": "4b09f8b0b5b9e8160ea01707d263a26da1c717b4279efd29f42da5fe555e7889",
+        "Doc110.ofn": "a5d952aa4634426b8b8e83c175fa37cf3955a48ca10c9684e1a8d2933fb174c7",
+        "Doc111.ofn": "bbdd05d2349f641eedb7a09f2c9c816891bf80193f64ba79a2f3888648dd523a",
+        "Doc112.ofn": "f9da46901c4186fd9dd8ad74a2c8a90e24834f4ed23a9c237ac1ecca9b649800",
+        "Doc113.ofn": "9be955fa08b3c98e7b2bf2e4e92f3457965c0c4d4405ffc0b77d88e8be8eb90c",
+        "Doc114.ofn": "e0b74e2e3350f4af73409a8c051fcf2d81866688d324a5e7503bf66f508262a0",
+        "Doc115.ofn": "4ebcf75b64d94ae14030a0da7cd3a9115d83b6dde38383a134f1fb8f13b255a8",
+        "Doc116.ofn": "fa71c37fedb00942e5f0775953f5722a2c6193b3c7563268240874c1c9f39909",
+        "Doc117.ofn": "55f235cb9ecffb1b8aafad7e970ca577a3fbad9a0dd94e902efed93fec6e7109",
+        "Doc118.ofn": "97fc10091aa64455af21bc5a7ce114b5ca686465bb371d38457951863e129266",
+        "Doc119.ofn": "163359bfd24de6fbafa5a1de0f8c7311988bcb5a8940a046088684e8fab8a6ad",
+        "Doc120.ofn": "40cc15b2ad7030d8282f68659d75e7d0fb7c66672f9202b9b90fd598e1f2e40c",
+        "Doc121.ofn": "77eea2223ebac9e7db3375c9dbc489259bd953e454e9ae09d474f53d0df01e0e",
+        "Doc122.ofn": "ffa23044db5937037938c0fe1ccd3fbca6b2436547061c599cbe044a316f009a",
+        "Doc123.ofn": "959a7c3fb6531681831cf616ba45e7e3a78d15058988e395e2e29967539897eb",
+        "Doc124.ofn": "b750ce0f72fe2f89d9f230b9e26aa0d4920ecd27bbd3fe3b5f33587c360336c0",
+        "Doc125.ofn": "af507a8503720141c212a41bfae32fb2f0015674384d7e90bdc90b2d79c32ad4",
+        "Doc126.ofn": "35b1cfc0fb0cb4d968c196b818d060e6728f580a3c36765074ccaeccac0f34d3",
+        "Doc127.ofn": "efada26d2d303a21dda0d437f5134ada54fdac03a16c7dce2db56d181ca211b0",
+        "Doc128.ofn": "d0e7f267bc527c0885ebcf7c73bfddc30818729dc7052008c001c076a659edc9",
+        "Doc129.ofn": "90ca3c7856b9ff77b61fd92142d63368eeae663c067b6ecc32b5b2172e4ee4f9",
+        "Doc130.ofn": "f4f4ac7c528a76f2c9105d47633a3510f19f71356762f014a8d4e0e8b109592e",
+        "Doc131.ofn": "65e518afcd8bbcaaff7dabd049895ceb462f194d8243c39ed56ff97dafc0caab",
+        "Doc132.ofn": "4f901c2100cadefc3c2c4e84a4872a1cbecfd1873bcd6dec268309a678161c13",
+        "Doc133.ofn": "b93536495820351f5f842e68465acfc0e780c910c6d088d05f11f0b8ca044348",
+        "Doc134.ofn": "84be8fd878bd10f36c306891e11b6c48655343a4939b080c1c490f14cb7300d0",
+        "Doc135.ofn": "b77fa377b20dec396f6239906e99dff720501292870dd2745544ccd11c3bb1e0",
+        "Doc136.ofn": "c7b496875a80b9f48edc647a383c2b124c3c481492936517fd62fce5f6604744",
+        "Doc137.ofn": "bfcc8197fc5d1f1c27b1af67bb6e4786e64e58b20d776f1d36d60fa3af96be75",
+        "Doc138.ofn": "3199c08d7532e5600b307b808e46f29a7756ca72b21ce31d340103bc1d49f7d0",
+        "Doc139.ofn": "5cb74f73d33df1e37e7752cc62572e853eb9a0376664f239d2900690e73589f9",
+        "Doc140.ofn": "d0df72b1591dad3bb5ea4172ec705ac534a24f21b1d0a931dfe80bc9cec4d0e0",
+        "Doc141.ofn": "50b1279ec35ad97861e46487ea61f63fa106bb9bb39497fca98d99634ed24506",
+        "Doc142.ofn": "922b1e869927dc4f57c211a35dbfcbd183d135a1ec159a7bfb5b1d4b01349b49",
+        "Doc143.ofn": "8ed72518441fd382df73b6c93b441bacf07ab608ac657ea66f1c8b037893259d",
+        "Doc144.ofn": "12265f98688b27874af1c59842e2b98bc5b202807e70eac4eab805ea35cada06",
+        "Doc145.ofn": "bfa6a5cc222e0cb94a397ac0940e03eb771a0e24fb5eac0722a3814a4e00f8f7",
+        "Doc146.ofn": "89ff82762d911e4fbbf57953869c90af79ed41af96085b53e68955032b93096a",
+        "Doc147.ofn": "82b0f649710108955a4bd24b00390209bf530b2cce4144095ecc6af50e6469ea",
+        "Doc148.ofn": "5a84fb2b023aeb65cdf971431626fdedd973b78cf81bef49c71079f44a0dc1f0",
+        "Doc149.ofn": "cffb792849d5876e2ae60c1c587cd33ea7bc59f2ba719f11310365307c3f99a0",
+        "Doc150.ofn": "b5f252d13a013f64cfdb692aba7dbce94a364a81a47c3d637eb623455b16836d",
+        "Doc151.ofn": "dbfd134d16ee109e86d4fc95288b5a8a71a8c02f8c56db3a31e95efff400bdff",
+        "Doc152.ofn": "32b10eaed292feb2964056b2d3e6bf844a4fad1f4bd1a0ce479acdafa015ca51",
+        "Doc153.ofn": "2fb4a117ec1eece151acd7c1c6796ce026ccde38894f4721df2c384902027b2c",
+        "Doc154.ofn": "a1f2f368155afdd1c3c59329ba011b8eadbdc0292ff795d9358c4bef667df923",
+        "Doc155.ofn": "5d650cece56a1f91fb10ff12115364332f23c4438ca84801d6319b2df08e244c",
+        "Doc156.ofn": "0ee9bbca4a663365f3e9a153231dd81b2cc4b959962ab7e0d85597f4049dad6c",
+        "Doc157.ofn": "9981d425ca611403c93e05ca6c401bd255e6f6ec6727714d612a6ca83dbceeea",
+        "Doc158.ofn": "00b33eb8849dcc67ca977df2ae89ef9418a4826c19a27423049ca8304e235bb5",
+        "Doc159.ofn": "cee35517b63e58999d9a939db15906d498b39538ba2888c60846bd00d2f791ac",
+        "Doc160.ofn": "56ad62e5de30be76c345204faa0204b28bad208f44b43d81390fab24c3eaefca",
+        "Doc161.ofn": "3d6e8753e6272249f37ca9a24be4b81eed94fed8c6b25eb15e7bab4052c5617c",
+        "Doc162.ofn": "ae136abaccf7f099c11ba737c825497e94c2ecb43651e900d986370d7954fb2d",
+        "Doc163.ofn": "6702d7d3287fc863e0a4bcc46cb48ca4323bffbf824a430efb93b2d9aaa8a8bd",
+        "Doc164.ofn": "5d4d1896ad0b0c817caefa0dcf879289989dffc30097bc9d7e6098a816acfcda",
+        "Doc165.ofn": "dfb22f8bdaeac9fe0a641ad3bc56f602c8ef96bae4f7ce5bf78f99e077b45a8d",
+        "Doc166.ofn": "eb3f8690bca036b10449d3fee7f4da5c99a64ad0ab4bac1264d75a48a8481ae9",
+        "Doc167.ofn": "27126eba2a8ffd02ebdd5351b735eba1e2bfdf582d10e55ced66285d90c2435b",
+        "Doc168.ofn": "af604bc1b0947d934746f0d8c30c862f1761ea75ae823e67b26b145bcc18390e",
+        "Doc169.ofn": "14b56f19ffe27ad579da7f91d66cb056522a50f5a429758477587dd59a60b149",
+        "Doc170.ofn": "676efc11e5a5808e286e9375f1c03798a60eaf03c54b907aeb1180787181b727",
+        "Doc171.ofn": "b7720194703d34ac99338aa840d2e15997abd1346bd0afbb541dbedc6504484f",
+        "Doc172.ofn": "192674c47dbbecdbfb9ec7ef2bb4fe84f654c9294d070a08ba70ef144747fc5f",
+        "Doc173.ofn": "c3e23869e8e22dbd2e7d68bc1ac0aaa4b75ff86c1e5ed32a3a53da9fee9280ec",
+        "Doc174.ofn": "d31f68ab5abe0f0c47626f63b6f76ca4c311dd751da9e32dde2005a18665e22c",
+        "Doc175.ofn": "3040b3050cb5131db285c96c01f78d458894d58095d1f328f5fc5f0f55141aa1",
+        "Doc176.ofn": "fc956384addd2e17bcab28f98be3d2fad6f6a728e37148e20d206aa5746151e5",
+        "Doc177.ofn": "779b36e83b7a4d425411606cf140de26f46d91771447bbd9891788f4f9e1ca1c",
+        "Doc178.ofn": "8bfc7dfd4fe44033d921388751f71b10c619cab28b517d7336163d84f3802b34",
+        "Doc179.ofn": "61acc9b0096f9aa9ec4f61d9b074cfdde0d2b711f3e3d2a6e25c186073d32a7b",
+        "Doc180.ofn": "469dce023c1ea37ef83b01dff69c8cce437de9ab25bf70a2614ab137cfe80fac",
+        "Doc181.ofn": "32a9377f1b3e97d70a7fcfc7d205d564a296a4dfec36b35d9def91c8f9e6c1d9",
+        "Doc182.ofn": "f3a2babbc6444c7e10dc52add2c273279177195f1034525895eabe635e9f0e4b",
+        "Doc183.ofn": "2bd0538eefb405928af6c133900799b1e49df180f1781fb0f1f4c43763896e90",
+        "Doc184.ofn": "8a287796853124e34b49137a35f7df5c6683334c927437ede575460fec427b2e",
+        "Doc185.ofn": "b2711f769d6b35da617f4ba12dbe4e73d24fd4cf4fb643475aef672034cee4b5",
+        "Doc186.ofn": "b0a3bf27a9b0ec6deee1c6e00fd1a5536f5ebc30ba948eb65b7e21f26318224c",
+        "Doc187.ofn": "5ebe69579322196c4382c381cff2f3fc7d738b85b3d1f09fea77337b06465a52",
+        "Doc188.ofn": "dc782d43150a0475f9344e8d6761163ba48606dcb6736a39559830f7d1cf5725",
+        "Doc189.ofn": "56f96d827e85d906729231e44907dcf5fd555d2dfc21123dfd7ca4c03c2717b7",
+        "Doc190.ofn": "7ff66d1a8c8a0d43a941f690bf3310602fc091efe3997aad5ae812d07534978b",
+        "Doc191.ofn": "293e5932505837b01e72404c193cbb549932db71f0f8343e6d3bef9a3b1fd7d4",
+        "Doc192.ofn": "fad014e487e9cea33ef12288f26703c2b656900dae23e9464f6d2a14c640a858",
+        "Doc193.ofn": "9339f9132117dcf19f44c7e6d72171545da11c16bedf974634fd2f4d4f6c45f7",
+        "Doc194.ofn": "c64f4a21d4bf54c745957db32b025761f4fb067654cae27ebf2eb0840f829c4c",
+        "Doc195.ofn": "8386c14ebbdd9c6d417750b3111844dc868584c2e2c82ac7b6fbc8d856655b38",
+        "Doc196.ofn": "aae0f29a54a8e0c090a8fffc7936d3675dc3ac229f629561354b7dcfc98eed05",
+        "Doc197.ofn": "6d7618c9fa2a83c0ee021fa0ce7029e9e4c5d10f01ba3432ac9eb8ab0b15f418",
+        "Doc198.ofn": "f2fa18d9abb236e9febb574b3afc75d560a570b12ea6d8a8d38b6ca152be3dba",
+        "Doc199.ofn": "6196c7bf2c19cb6881059650ff70159ecdb857d415ae07393929917501b775f1",
+        "Doc200.ofn": "c6e557e120d97b8ad7d8736fa723d9b72ddea7ad5358d730732d1bf1a6e26d52",
+        "Doc201.ofn": "9c798eab95fa067a0ce2176007bd0ef26a319f44a002b4b217113f5a8eb29c37",
+        "Doc202.ofn": "372566349d1da098752471e34ec723c120838564554cd4466e6a2d3e8860d56b",
+        "Doc203.ofn": "b939ed188073bcf702cb6b25d74b81c4637e0447b77c7f09f40b878111341b58",
+        "Doc204.ofn": "68ff7c931c8ac44c5f8d3ef2b644d73a827e3418c8d27ee883aa0821e483f1a9",
+        "Doc205.ofn": "fa24e16d708d06d5db10a727ccbf0ee7c31e3b83be775cd5400d69cb21179959",
+        "Doc206.ofn": "73e2268989b0d968e3735ff519f2a7b19fe0d2de24e110ba56a2820cb007bcb5",
+        "Doc207.ofn": "403835e03307d4613e129a04725109691d7c8b436a18934c5e667a7b66162e40",
+        "Doc208.ofn": "436f2216aadc4133bffb57d808dca9084faf189e927d0bde816dd8fe687a6b89",
+        "Doc209.ofn": "9813e3d9b670ff940585d7538d74d796312c765be32a29dd05ae642b58c9bdc8",
+        "Doc210.ofn": "cddcd0f3b81199ec1026537a1a86a337a41abadb2f4401b78bdb887e64f3839b",
+        "Doc211.ofn": "034fd0d7695dc294c4952dbab941a77b7674462df5c40f1bdf08ca4de6d74d97",
+        "Doc212.ofn": "908f2a078b26457436179a4a401958686b21a63aaa6cb1b8384917ca9acba5b1",
+        "Doc213.ofn": "a98790cf7bb33fcb3374b3f8ebedc5766f5e54e122dcd8bc5549bfb14cfbd684",
+        "Doc214.ofn": "561c5eb20d911dc6fa34a36d05e26e3da9cd13e002526698eff7a65847832b4e",
+        "Doc215.ofn": "a90dc97dd20964468900393ef1c713c781e91a4f4942207003b131b0a3b6c6e6",
+        "Doc216.ofn": "c21c300515e63f143baa5246fc1d2ddf8e882ca197e8ebd292072a78b90a7c15",
+        "Doc217.ofn": "d720f1e1fe0401dc70232804a57589973f9924a89d62f74ee11ef0b2fb485ad0",
+        "Doc218.ofn": "53142a3c61d883d252eb3584066644a1bcc164e56bc6d11e2afb35a1464ba2f6",
+        "Doc219.ofn": "d20fe4bcdac3e950c09ada7a1d930463c511b437113bc8040ce1811f115adbba",
+        "Doc220.ofn": "ee4fa8ded96cb24fccb7cd1022e847e0f47b07fb1175a61cf3f88c00a510808d",
+        "Doc221.ofn": "149c5db39813ff9123c346335461974799de446f7e1076a31dd09f268a126d19",
+        "Doc222.ofn": "047acc974d61a52731b8a7addeea32f55aab24a8fe51be762be1e94078aecdb9",
+        "Doc223.ofn": "9e50749f88d62250a735877d86b8b17b3d1b0b2d5720f083d0598a9769af8d5e",
+        "Doc224.ofn": "c2169854dc222e6b96a1d48fa573915e8dfbbe5edb9ddb0cf52147bbcdc3e482",
+        "Doc225.ofn": "b419eff3945ebc2ed8fea0851ba7b6194b04858d7aaef7c35c58b83ef4a0ee0d",
+        "Doc226.ofn": "ef2ce79e4fba5eb5ea84666a126ecfc02381347de27bd1ab73e69db05b8b6153",
+        "Doc227.ofn": "dd26b73ad93eca1b7188b5c35769500ae704e71ffbf12fe0066add546d802f18",
+        "Doc228.ofn": "26e6b8b01d033580405f08b7a1c2d98d4cf71beaa27d48f5dc03822abda55d48",
+        "Doc229.ofn": "5f4692f5f2547788784cc526201092faa06adcd2ca7cad3921f6af01962753d4",
+        "Doc230.ofn": "55b64bf20d26a15c8e85d101f1a1b522c9cf1d71e37a3d1625babf1102135ff5",
+        "Doc231.ofn": "3501460981ed441a82658908cb58a0f84e638f91516a7cb9de85cd01fa4a5cc0",
+        "Doc232.ofn": "0b8aeef7a15d966fd29cc9ab36ec2b104bb1dec7b98b532e6ade2f6d0f2c1a81",
+        "Doc233.ofn": "ffaee21d7bb2d9d539450ba7a3d2711b5116ace471de18ed9501f00e4c353fa0",
+        "Doc234.ofn": "846f4852089ee3f6fe0ad283758da12d182334b1cec6fb93a6e6415bb24a7b3f",
+        "Doc235.ofn": "d0874c4a22438ad34877d8cd2622e368e59cbbbb17719cf1b169c28f55251938",
+        "Doc236.ofn": "5ea52e968e82d8d60431e965e6cb90b43f8a35536504258bcd3db97bb41caa10",
+        "Doc237.ofn": "9a48951ce812765b9c724e571ffd85bc3fe89060b5712194b3737f1d89a0e2ae",
+        "Doc238.ofn": "21d3da3748ec75d8e6c130c06a8a375e4901ed9b4628d6d7a5c664f0415fad21",
+        "Doc239.ofn": "6654f6b4e037081c38352d30f3306111701c52893b6409be1a12b7933126a282",
+        "Doc240.ofn": "7b739960a87e1aefdfc048f1e48748510eed64907c9469ef8553d466c4725881",
+        "Doc241.ofn": "71f63903300bcaafad90936cff8d379a7b172ce7ed095c7152490869f73adc0b",
+        "Doc242.ofn": "19dfd9537f9df1d265dc0db522f9fbda8c2ac0a8717c45c9bbcf7a3ba8c9c570",
+        "Doc243.ofn": "40fcc078dcf67804d11f07cf1240abeef5d466db3d41eca333ab3d05b83aedf3",
+        "Doc244.ofn": "1123492e7430c2cbbdbd5178d1bcce39b5cd66cb680c81caf751eaf5f56f9a20",
+        "Doc245.ofn": "5c72dbbbff60549d588a5c0d8d1b1e25f5623834af8ae069a640dc0c61a66065",
+        "Doc246.ofn": "2285cdf037c489ee8495d3b9d5099389e2836f7d72d8889ec0aefef4ae6e6437",
+        "Doc247.ofn": "9c612108ed3b959a152954afdfe9c908633229e8f97ca2197d483686415b499f",
+        "Doc248.ofn": "8f32127e15821b8d02168cce1fb1f83d6b24ef59172f559e1ec057e8e005cc4a",
+        "Doc249.ofn": "3ddf1c29ef4d873525fb325abef316420e9fcec7a70dbf0c2ab0f2c8ad423ae4",
+        "Doc250.ofn": "7beefe5a60b4e0ace3b2fe6752876cc77276540ad271db401e0f2cf933da0a63",
+        "Doc251.ofn": "430e6a39035dd7f9ea4f34bd2004f907f00afe98cada1ac8363f74e2b4348f3f",
+        "Doc252.ofn": "8bfcd01b099c64496d685f5f2167239cae3a03d41da948c0b7988d973d946336",
+        "Doc253.ofn": "a5bcd3193e024829cb07d66db00263db949e893081c8297082ed81739f83f41c",
+        "Doc254.ofn": "657f9ae79219bb893e91a6e94c9024541cc680f5eae3e2c5b2796de7692efd26",
+        "Doc255.ofn": "c6c95881cd00a7e419bbb9225a5bb90ac306aba198f24bb24a5f27860132d07d",
+        "Doc256.ofn": "ba132235d6af2bca00be1313c6dfb27a88767abb683f43c86b89fbbc1170e352",
+        "Doc257.ofn": "e90c4804b7ab0c5069b114c6640808b97e264608e1f24c4d40c9e9f22250699c",
+        "Doc258.ofn": "fdedf036790f5974656c65593104c4c4c4b2f51ef224331f19faf522ea227cb7",
+        "Doc259.ofn": "5b4ed2ca42238b7021bb7ac7eb9d6478ec88c6472e5eb9f39c152d4540214b5f",
+        "Doc260.ofn": "fa6de12a2c44fdfc470a331348c9adf153cfa4afc64ce27fa6df81af59d76907",
+        "Doc261.ofn": "93f574293250860a9b069b095995f3a3f69e96bdafaa95eb6a578099f5d80d25",
+        "Doc262.ofn": "2b9dce748272704bc47336b1cd2f2dbb914057ca8bf4b78e49887c2825a9bce5",
+        "Doc263.ofn": "4963cf2d9cb9ddeccbeb566fb5813ec1b5cca1ef0160fe48763a6694990a28b8",
+        "Doc264.ofn": "2f6d75d43f9826254ae30663cfb83ce16174fb27412a5f1219d6550ed1bfc15c",
+        "Doc265.ofn": "86dfc88597c0a777cc7840ef5993df4f8f199f22c09a5703001ac9b8850472a7",
+        "Doc266.ofn": "5d99a675a54933348e9662cdd8a4d89292ccb8075ec5491b7b00090fa757affb",
+        "Doc267.ofn": "ac322aa75a24eea07c1f32f7f517a62ed6e658063c91ffa6a859336edb2d3581",
+        "Doc268.ofn": "91d24f3bad297c79ccb1306558c06422d60623aa8f2ae3f325865e5de714a7f9",
+        "Doc269.ofn": "9a377b13d6e861476b08e38096f3fcb9942273578468ceb44b2b140ffe496560",
+        "Doc270.ofn": "dc90a89d2a6f75d3027fe2e852d6838cfaee8afc6b8981e2f1fb29e90edeba37",
+        "Doc271.ofn": "4ab7aa6cf5d242734bf1ae64e7c0d375c023af0fa706d12c3cda22062af1a173",
+        "Doc272.ofn": "97a3cf8dd479fe26339d955b6ff286c4a90e796fc1f007f1e6f03874bd3af0d4",
+        "Doc273.ofn": "6fc292c3647e4e4035fe74358922729262e6eff4353266978c6abe97e893f310",
+        "Doc274.ofn": "f6382084d3c26807a14f361201b01d3007cf1650a88096fed7212072c176f650",
+        "Doc275.ofn": "8934006bcc8d5e7628535ec42f5270e938d9847e690abeb1f472e936107bc51b",
+        "Doc276.ofn": "4a577933299313cc84c34c70d4399e954f92acad1bc0bd3b0a0d34aeea028f95",
+        "Doc277.ofn": "eb97afa9291857e8c081a6a7e30e8c7c665e22aac750cc024b830797d86eb632",
+        "Doc278.ofn": "94e397ba14597b79252d5a826cf9734bff38f6378f56a25bb91805f9738eb4bf",
+        "Doc279.ofn": "4ed13a87aae5b6d5ecf43406d89948caa5742995f8bae24c9604ef98a64d856b",
+        "Doc280.ofn": "f91b71460e33cd4ab15ff530a731ecad836f468f31baf2adc50dcb12cf378318",
+        "Doc281.ofn": "590b12c4e7dc0c101486571e999ceb519d5052a89e8ac13dce48b981edca28d4",
+        "Doc282.ofn": "fe1ae2c9107197f956eef0e093cd2af88e343d76a48c31a415788c8740aa590b",
+        "Doc283.ofn": "76a267a4c7297dd4ce99fe84232b2900c3d13144259076043ab09fd80af635cf",
+        "Doc284.ofn": "ebd12eab77cd00c0de146d99ece0113229cd013a634a3af8bf28519502f31473",
+        "Doc285.ofn": "50dd08ac34d9b25e4f0d95aee491507df17c6d5f24bad8cc9365b9908ed8b401",
+        "Doc286.ofn": "11b27a854b73874de6f0aa83f2299f87578d6131f8610ae84503bbd239644a34",
+        "Doc287.ofn": "c25c9b6fe5f4cf61a086f17f7b0ee2c37174ceeb42f7cd39c2e587fad59d5f64",
+        "Doc288.ofn": "e4d39416034d47b61214e9c26b92be22f540e8bd7565571263ea37fefe2bd394",
+        "Doc289.ofn": "f967dacc701a2a91a8bb66081a431a1dee3d8533dc032dffbed5b97172ec50fc",
+        "Doc290.ofn": "700fe4f0d6d6d36292fcbe23834614a53aa69e474520c7f40181c63fb1fe118f",
+        "Doc291.ofn": "ea93280d4aba7cc366977aae55ce3fe6cbd9a8fb6ae6270c3b08cfc0dc53afd2",
+        "Doc292.ofn": "66bf6b922d73028f2330f232527766d4afe1327984f2d13b7fccc29e88ed5d9d",
+        "Doc293.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc294.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc295.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc296.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc297.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc298.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc299.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc300.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc301.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc302.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "Doc303.ofn": "d449cdb4159eb482a3cfccafdd5656e903a1b8c26e4876e5163234a4e8b0448e",
+        "cases.json": "04f6d65addc1ae50a7f68f1b1a91842a96f0ba48fc6d7b0612590f1f9ee376b0"
+      },
+      "rejected": 44
+    },
+    "safe_constant_audit": {
+      "OntologyInputBridge": 172,
+      "OntologyInputBridgeIntegration": 13,
+      "OntologyInputBridgeRegression": 54,
+      "OntologyInputBridgeRuntime": 37
+    },
+    "unsafe_compiler_constants_excluded": {
+      "OntologyInputBridge": 182,
+      "OntologyInputBridgeIntegration": 36,
+      "OntologyInputBridgeRegression": 584,
+      "OntologyInputBridgeRuntime": 112
+    }
+  },
+  "input_bridge_source_sha256": {
+    "input_bridge/ast_checker.py": "9c3a5e14a331ee42b9582e0a8a26f9ca0793202c678fd4ff5e0e1716d563c099",
+    "input_bridge/check_file.py": "29d458b3460630d39f770400be9dadb2552cbd37d2659cd3291076893c8297f9",
+    "input_bridge/fixture_documents.py": "1993a99e6a2d2d76d03aaadccd0949f82a3d018997aff3851db89ef948f99613",
+    "input_bridge/lean/OntologyInputBridge.lean": "d7371d3ffa296cd271fc1ac55f4b92684b445d0c6deeed23293b98e483d3bcfe",
+    "input_bridge/lean/OntologyInputBridgeAudit.lean": "31120b73ff6c65ebc5ffc0926b06c1fc59d81b7f03ba6a1dfca5870ca8f0679d",
+    "input_bridge/lean/OntologyInputBridgeIntegration.lean": "ec2fe3a98609d043f39a44476eedb94d8062d00e3bf83f0ee3a4828be2d87069",
+    "input_bridge/lean/OntologyInputBridgeRegression.lean": "18da3f33eca152968e3b804504963fce700cc4447635bc97b87481d5625e29c9",
+    "input_bridge/lean/OntologyInputBridgeRuntime.lean": "262d34cd081c435b5825b3fc24dc01d6add9b9e58dd8bae62616e662049e3d05",
+    "input_bridge/make_lean_fixtures.py": "d5a834eaf0800672c4601da4cd0fe3ddd1ec054cc40fe4bd6bc73d481731a289",
+    "input_bridge/make_runtime_fixtures.py": "f6453973187667454d658c6c881df29e5e10abed2e8179b2e64dc5d02de45ef8",
+    "input_bridge/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "input_bridge/tests/test_bridge.py": "da49b5a3696ac23464695c1b32b59b5718599cbbe93a50b5185b764f3846be9a"
+  },
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "module_axioms": {
+    "GoalMinimal.lean": {
+      "OntologyAssurance.all_future_requests_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.answer_bucket_exact": [
+        "propext"
+      ],
+      "OntologyAssurance.answer_table_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.bool_bucket_equivalence_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.coversBool_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.exact_report_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.finite_maximal_above": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_equivalence_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_maximal_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.goal_summary_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximalProfiles_cover": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximal_above": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.maximal_matching_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.mem_maximalProfiles_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.middle_is_invisible_to_two_goals": [
+        "propext"
+      ],
+      "OntologyAssurance.middle_is_not_candidate_equivalent": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.omit_maximal_changes_answer": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyAssurance.lean": {
+      "OntologyAssurance.beacon_goal_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.candidate_semantics_iff": [],
+      "OntologyAssurance.compiled_candidate_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.finite_ontology_report_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.four_verdict_transfer": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.idle_discriminator": [],
+      "OntologyAssurance.joint_cannot_decode_strict": [],
+      "OntologyAssurance.joint_discriminator": [],
+      "OntologyAssurance.observation_decoder_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.ontology_recheck_old_duty": [
+        "propext"
+      ],
+      "OntologyAssurance.projected_beacon_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.review_projection": []
+    },
+    "OntologyFixture.lean": {
+      "OntologyAssurance.Fixture.all_trajectories_covered": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.authorized_closing_trace": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.bad_input_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.canonical_in_models": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.finalization_after_authorized_closure": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_gate_ready": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_run_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.fixture_verdicts": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.grounded": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.impossible_grounding_for_false_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.model_is_canonical": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.physical_hold_fixture": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.physical_pass_fixture": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.restored_pass_still_open": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.same_verdict_changed_context": [
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.stale_gates_not_ready": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.Fixture.underapproximation_false_pass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyInputBridge.lean": {
+      "OntologyAssurance.OWL.InputBridge.accepted_source": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.accepted_surface_projection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.checkedTBox_sound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.layout_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.statement_compile_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.surface_compile_exact": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.tbox_compile_exact": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyInputBridgeAudit.lean": {},
+    "OntologyInputBridgeIntegration.lean": {
+      "OntologyAssurance.OWL.InputBridge.Integration.checked_base_tbox": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.correct_hold_packet_accepted": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.drift_tbox_rejected_at_input": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.omitted_axiom_rejected_at_input": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.replays_with_drift_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.unchecked_drift_changes_verdict": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Integration.verifyWithSource_sound": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "OntologyInputBridgeRegression.lean": {
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptA": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptB": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptB_drift": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptBase": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptEmpty": [],
+      "OntologyAssurance.OWL.InputBridge.Regression.acceptNary": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileA": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileB": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileB_drift": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileBase": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileEmpty": [],
+      "OntologyAssurance.OWL.InputBridge.Regression.compileNary": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectDrift": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectDuplicateClass": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectExtra": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectInvalidGroup": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectMergedTokens": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectMissingGap": [
+        "propext"
+      ],
+      "OntologyAssurance.OWL.InputBridge.Regression.rejectWrongWindow": [
+        "propext"
+      ]
+    },
+    "OntologyInputBridgeRuntime.lean": {},
+    "OntologyLifecycle.lean": {
+      "OntologyAssurance.LifecycleBridge.compiled_physical_exact": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.every_boundary_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.fail_physical_nonvacuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.four_physical_verdicts_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.inconsistent_no_physical_world": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.invalid_packet_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.model_accepts_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.no_close_no_disappearance": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.ontology_end_to_end": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.pass_physical_nonvacuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.physical_summary_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.run_end_to_end": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.stale_packet_rejected": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.summary_owl_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.typed_gate_sound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.valid_within": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.verified_exact": [
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.withdrawal_verdicts": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.LifecycleBridge.withdrawal_witnesses": [
+        "propext"
+      ]
+    },
+    "OntologySemantics.lean": {
+      "OntologyAssurance.OWL.all_assignments": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.axiom_eval_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.expr_eval_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.interpretation_local_ok": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.mem_models_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.owl_evidence_projection_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.owl_model_projection_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.singleton_assignment": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OntologyAssurance.OWL.singleton_satisfies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "new_declared_axiom_reports": 107,
+  "new_module_count": 10,
+  "remote_ci": "NOT_RUN",
+  "source_sha256": {
+    "GoalMinimal.lean": "eed0e0cd497c5e91e6d5db78fcac1459a239883e45b598d6b3b0e27626ef1658",
+    "OntologyAssurance.lean": "062ebb3ccf9e00da101c603896fd1294a8bf99c310c92dda3a78aba81a5fc901",
+    "OntologyFixture.lean": "341c7947a45a15cdfc8e8f0940c608a1abe99838187e3635243cc0c7eb9494a8",
+    "OntologyInputBridge.lean": "d7371d3ffa296cd271fc1ac55f4b92684b445d0c6deeed23293b98e483d3bcfe",
+    "OntologyInputBridgeAudit.lean": "31120b73ff6c65ebc5ffc0926b06c1fc59d81b7f03ba6a1dfca5870ca8f0679d",
+    "OntologyInputBridgeIntegration.lean": "ec2fe3a98609d043f39a44476eedb94d8062d00e3bf83f0ee3a4828be2d87069",
+    "OntologyInputBridgeRegression.lean": "18da3f33eca152968e3b804504963fce700cc4447635bc97b87481d5625e29c9",
+    "OntologyInputBridgeRuntime.lean": "262d34cd081c435b5825b3fc24dc01d6add9b9e58dd8bae62616e662049e3d05",
+    "OntologyLifecycle.lean": "26b967f8fb3463a6850e7181316af7ab023e8a3693f88ed0f1b57fbdee423bc1",
+    "OntologySemantics.lean": "9cd07d3af7ee9c3e04395e38fe9fd240e316612a20d5456d60b8654f0fe6c613"
+  },
+  "status": "PASS",
+  "upstream_declared_axiom_reports": 33,
+  "upstream_files_verified": 10,
+  "upstream_pins": [
+    {
+      "path": "BeaconFiniteClosure.lean",
+      "ref": "61a87eba4c0c059c944474bbfd4c0d06c44b4a0f",
+      "repo": "GhostDriftTheory/beacon-finite-closure-foundations",
+      "sha": "ba6789914468166d820315b0f409b32f08992c25"
+    },
+    {
+      "path": "ResponsibilityOS/EvidenceDecoding.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "3890407b3e60192c89f397238b76f61aa9f1e3b0"
+    },
+    {
+      "path": "ResponsibilityOS/ObligationLineage.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "27e2dbbe7a7caf0a118105ded4ce1a7f089a851d"
+    },
+    {
+      "path": "ResponsibilityOS/ObservationClosure.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "c84eb66ed30be1b1541c230dd7b74a7693716025"
+    },
+    {
+      "path": "ResponsibilityOS/CrossAssurance.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "3334e6a24b8fe8f2560fe60b91713c0cfc003cff"
+    },
+    {
+      "path": "ResponsibilityOS/BeaconEvidence.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "5e2ac398fe1ecf4866c8098ad57df93dafd3d49c"
+    },
+    {
+      "path": "ResponsibilityOS/RowMargin.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "14d967f12fec9cae649c6510b2300323e0de54df"
+    },
+    {
+      "path": "ResponsibilityOS/EvidenceToHandoff.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "9615d0706890edde14ce68dcb25f7a990f959315"
+    },
+    {
+      "path": "ResponsibilityOS/FourPulseRecovery.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "ee940b672e800b4e7a0da130554f1956d4f6b064"
+    },
+    {
+      "path": "ResponsibilityOS/ResponsibilityHandoff.lean",
+      "ref": "911660d57f20ae9a38605120375b8ca58713a096",
+      "repo": "GhostDriftTheory/responsibility-os-foundations",
+      "sha": "55051eb87f16651e9b79c690ee48db27edb9fbde"
+    }
+  ]
+}

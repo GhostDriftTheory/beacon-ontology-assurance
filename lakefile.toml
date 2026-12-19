@@ -1,6 +1,6 @@
 name = "beacon-ontology-assurance"
-version = "0.2.0"
-defaultTargets = ["OntologyAssurance", "OntologySemantics", "GoalMinimal", "OntologyLifecycle", "OntologyFixture"]
+version = "0.3.0"
+defaultTargets = ["OntologyAssurance", "OntologySemantics", "GoalMinimal", "OntologyLifecycle", "OntologyFixture", "OntologyInputBridge", "OntologyInputBridgeRegression", "OntologyInputBridgeIntegration", "OntologyInputBridgeRuntime", "OntologyInputBridgeAudit"]
 
 [[require]]
 name = "beacon-finite-closure-foundations"
@@ -17,3 +17,23 @@ name = "GoalMinimal"
 name = "OntologyLifecycle"
 [[lean_lib]]
 name = "OntologyFixture"
+
+[[lean_lib]]
+name = "OntologyInputBridge"
+srcDir = "input_bridge/lean"
+
+[[lean_lib]]
+name = "OntologyInputBridgeRegression"
+srcDir = "input_bridge/lean"
+
+[[lean_lib]]
+name = "OntologyInputBridgeIntegration"
+srcDir = "input_bridge/lean"
+
+[[lean_lib]]
+name = "OntologyInputBridgeRuntime"
+srcDir = "input_bridge/lean"
+
+[[lean_lib]]
+name = "OntologyInputBridgeAudit"
+srcDir = "input_bridge/lean"
